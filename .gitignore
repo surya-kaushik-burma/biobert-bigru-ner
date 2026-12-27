@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+data/
+*.tsv
+*.keras
+*.npy
+week2_submission_outputs/
